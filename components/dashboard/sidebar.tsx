@@ -28,7 +28,6 @@ export function Sidebar() {
 
   return (
     <aside className="hidden lg:flex flex-col w-64 h-screen bg-slate-950 border-r border-white/10 fixed left-0 top-0">
-      {/* Logo */}
       <div className="p-6 border-b border-white/10">
         <Link href="/dashboard" className="flex items-center gap-2">
           <div className="w-9 h-9 bg-gradient-to-br from-blue-500 to-cyan-400 rounded-lg flex items-center justify-center">
@@ -38,7 +37,6 @@ export function Sidebar() {
         </Link>
       </div>
 
-      {/* Menu */}
       <nav className="flex-1 p-4 space-y-1">
         {menu.map((item) => {
           const isActive = pathname === item.href;
@@ -60,7 +58,6 @@ export function Sidebar() {
         })}
       </nav>
 
-      {/* Logout */}
       <div className="p-4 border-t border-white/10">
         <Button
           variant="ghost"
